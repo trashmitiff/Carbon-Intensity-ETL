@@ -37,6 +37,8 @@ docker-compose up -d
 ```
 
 ## 📊 Dashboard
+<img width="1395" height="975" alt="carbon_etl" src="https://github.com/user-attachments/assets/466d5be0-d638-4a4a-ab3b-168dbe20fd32" />
+
 - Actual vs Forecasted trendline comparison
 - Trend analysis of different energy sources - customise view with interactive filter
 - Granular table to monitor latest Carbon Intensity scores
