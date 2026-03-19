@@ -37,8 +37,6 @@ docker-compose up -d
 ```
 
 ## 📊 Dashboard
-
-[Sample dashboard](https://lookerstudio.google.com/reporting/1bdef7c1-6d21-4c0e-bd8a-4a8a80fdd51b) to visualise:
 - Actual vs Forecasted trendline comparison
 - Trend analysis of different energy sources - customise view with interactive filter
 - Granular table to monitor latest Carbon Intensity scores
